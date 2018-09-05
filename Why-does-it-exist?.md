@@ -1,5 +1,3 @@
-## Why does this library exist? 
-
 `When there are so many alternatives out there`
 
 It would be nice to have a JSON serialization / deserialization library
