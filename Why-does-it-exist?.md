@@ -1,4 +1,4 @@
-## Why is this library exists? 
+## Why does this library exist? 
 
 `When there are so many alternatives out there`
 
